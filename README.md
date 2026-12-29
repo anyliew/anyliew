@@ -22,7 +22,7 @@
 📊 **This Week I Spent My Time On** 
 
 ```text
-🕑︎ Time Zone: Asia/Singapore
+🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
 No Activity Tracked This Week
@@ -56,5 +56,5 @@ PowerShell               1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 05:44:54 UTC
+ Last Updated on 29/12/2026 06:44:51 UTC
 <!--END_SECTION:waka-->
