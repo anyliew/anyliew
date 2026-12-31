@@ -22,7 +22,7 @@
 📊 **This Week I Spent My Time On** 
 
 ```text
-🕑︎ Time Zone: Asia/Singapore
+🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
 No Activity Tracked This Week
@@ -43,18 +43,17 @@ No Activity Tracked This Week
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in Python** 
+**I Mostly Code in JavaScript** 
 
 ```text
+JavaScript               5 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
 Python                   5 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
 Rust                     4 repos             ███████░░░░░░░░░░░░░░░░░░   26.67 % 
-JavaScript               4 repos             ███████░░░░░░░░░░░░░░░░░░   26.67 % 
-Go                       1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
 PowerShell               1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
 ```
 
 
 
 
- Last Updated on 30/12/2026 05:49:23 UTC
+ Last Updated on 31/12/2026 05:50:52 UTC
 <!--END_SECTION:waka-->
